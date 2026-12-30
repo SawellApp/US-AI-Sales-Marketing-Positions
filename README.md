@@ -2,9 +2,9 @@
 
 Customer-facing and marketing roles from employers tagged as AI companies in the Sawell catalog. Check the job description for technical requirements.
 
-**220 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
+**211 listings · 2026-12-27 snapshot** · One listing per company and role. Open a role to check current availability.
 
-[All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions)
+[Search by employer or location](https://sawell.app/ai-sales-jobs?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions)
 
 | Company | Role | Location | Function | Posted |
 | --- | --- | --- | --- | --- |
@@ -219,12 +219,3 @@ Customer-facing and marketing roles from employers tagged as AI companies in the
 | Placer.ai | [Account Executive](https://sawell.app/jobs/account-executive-at-placer-ai-cj_b8e58aa1ff001f9a7cac59ad7a2bc6ebb2e6a4cc?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | US | Sales | 2026-11-30 |
 | Nooks | [Manager, Customer Success (SMB)](https://sawell.app/jobs/manager-customer-success-smb-at-nooks-cj_ebb9ac34c59e159fbf791cfcd791ad187c2143d1?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | San Francisco, CA | Customer success | 2026-11-30 |
 | Podium | [Account Executive - Phoenix, AZ](https://sawell.app/jobs/account-executive-phoenix-az-at-podium-cj_a95fd1845050e7ee37d0804dfa2ed91d24954fb4?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | Phoenix, AZ | Sales | 2026-11-30 |
-| Probook | [Enterprise Account Executive](https://sawell.app/jobs/enterprise-account-executive-at-probook-cj_c5526dfce4426e5d2a38b2bf28908be38e321fb9?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | New York City, NY | Sales | 2026-11-30 |
-| TENEX.AI | [Cloud Security GTM Sales Specialist](https://sawell.app/jobs/cloud-security-gtm-sales-specialist-at-tenex-ai-cj_f4faab21e8cd31fb8fe378b964f0cc96cdd8bfa5?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | US | Sales | 2026-11-30 |
-| TENEX.AI | [Enterprise Sales Director-Microsoft](https://sawell.app/jobs/enterprise-sales-director-microsoft-at-tenex-ai-cj_463d1fe4eb1be2cb5ba6bde87fa2f03f84a83e37?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | US | Sales | 2026-11-30 |
-| Luma AI | [Enterprise Account Executive](https://sawell.app/jobs/enterprise-account-executive-at-luma-ai-cj_bc775ff80beed3ddb6c19f359fa6ad7c937864da?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | Chicago, IL | Sales | 2026-11-29 |
-| Pivotal Health | [Director of Marketing, Health Systems](https://sawell.app/jobs/director-of-marketing-health-systems-at-pivotal-health-cj_73d21572b2cf5d4306a1758abcb3adfa6a10e218?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | New York City, NY | Marketing | 2026-11-29 |
-| Coram AI | [Account Executive](https://sawell.app/jobs/account-executive-at-coram-ai-cj_2ed95292b564e11f231a6ce955b5c587355afc5d?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | New York City, NY | Sales | 2026-11-29 |
-| Artera | [Sales Account Executive (Oregon)](https://sawell.app/jobs/sales-account-executive-oregon-at-artera-cj_f32bd9993385da2a53450a547633f632d96115c9?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | US | Sales | 2026-11-29 |
-| Jerry | [Remote Sales Associate - Retail/Service Backgrounds Welcome!](https://sawell.app/jobs/remote-sales-associate-retail-service-backgrounds-welcome-at-jerry-cj_1a84c05fbd20ada2d76b563896b8b83f5ee6f0af?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | New York City, FL | Sales | 2026-11-27 |
-| Jerry | [Remote Sales Agent (Insurtech Startup)](https://sawell.app/jobs/remote-sales-agent-insurtech-startup-at-jerry-cj_74f0a000ea14e89e2e6e27b52e5516d4f7faf435?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | Phoenix, TX | Sales | 2026-11-27 |
