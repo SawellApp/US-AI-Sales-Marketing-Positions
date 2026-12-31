@@ -6,6 +6,8 @@ Customer-facing and marketing roles from employers tagged as AI companies in the
 
 [Search by employer or location](https://sawell.app/ai-sales-jobs?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions&utm_content=search) · [All Sawell job lists](https://github.com/SawellApp) · [Check a job link](https://sawell.app/is-this-job-still-open?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions)
 
+> 🔌 **Want more real-time jobs?** Connect the Sawell MCP server to search live openings from Claude, ChatGPT or another AI assistant. **[Setup guide →](https://github.com/SawellApp/.github/blob/main/MCP.md)** · Sawell membership required
+
 | Company | Role | Location | Function | Posted |
 | --- | --- | --- | --- | --- |
 | Selector | [Customer Success Manager](https://sawell.app/jobs/customer-success-manager-at-selector-cj_ba401495822ab2fde06c0709b1c8e86688559d50?utm_source=github&utm_medium=list&utm_campaign=us-ai-sales-marketing-positions) | Santa Clara, CA | Customer success | 2026-12-25 |
